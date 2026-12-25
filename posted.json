@@ -1,8 +1,8 @@
 {
-  "last_post_date": "2026-12-24",
+  "last_post_date": "2026-12-25",
   "channels": {
     "AI": {
-      "last_post_date": "2026-12-24",
+      "last_post_date": "2026-12-25",
       "urls": [
         "https://www.itmedia.co.jp/aiplus/article/2611/04/2000002886/",
         "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Dd0NYMXBLVl8tTno0QTBLUGhHRG81ZFZuenBCYVNpNF94Y2d4MW9kaVNheEJVZXRJVWh5R000THJwbXRXTkJFRVJaYzZBNXNaLXdQZXRDd0l3N3VtQTl0NkRUeG83Z1gwYjFGQkZGNlNIdXpQUkV3NnJ6aGVnU1k?oc=5",
@@ -508,7 +508,17 @@
         "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
         "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JbXlwWERJOUszTTFyc0hpMXZ5YWR3STdQUEhFSXI5MnhjWklvMW1RX09kMnFkNUV6TjZkUUFyVE1YUkdJdUh0elRscXFXSDJuLVE?oc=5",
         "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjhRV2pHdXZ3VGhsVG0xeEFfZmhGOC1FWUdoOHNYVk9oRTM3LTZ6Q2Qtdjc0TWFEcFFFR1hFZ1NqYUU3SUVxTWdfbWFYZjNkcURiaDR2SEY0dGpwa05KaFhTNmExNzE0eUR1TEFKTFFSR2xweDNjT3lpS1RPMUVfN01ScjVwdWhGOU1BVDRR?oc=5",
-        "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/"
+        "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
+        "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GTGo1N210czhQbFJuOEFTY3h0R0JTXzN0dlc1VzNiNmlwVU50RUNPeFp6OXdUTEVibTFFcWJ3V184Wnh2MnBObk1weWx5SWpSRWJHXzN1UlpneTU1U0xiSVlFcnVwbi01dmc?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zb2tJdDN4NTQyeU9oeEdzNW9DSVNMc0lYZEppdTRsbWlIQTE2cy1yWEVYc3F0QlVpZ3ZDckw3QWJoVDBPb0YtOGJETzcwdTJpVDVFUzlJM0FLMTJRcGo0Z21zX1FxbjRaT0E?oc=5",
+        "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcEtISkozTlhGaDNwTHNWQ3JsajRXYVp5SlIxTnRQbUswN1otazVaVjRoVWJ6QVBRRU90NzdWWFVVb3Q5ajhnR21OR3Bibks2d2h4aXlLdWVXS3dHUEE1UG15NVB2SWdxNE1McGF6aWlpQklVRGdyLXRZXzNBakQxNW5QLW1qNFEtd0NrOHRSbUpRWVF6b3doNzd2WjZRVEFlQUZqOW9CX3gzdnVwNU9KQUdmeWs1WnJWTTlJNlhSWHVoVkFSMlE?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aVWlaQ3ZubVBCSnRCR3p2d3FwSTJ6VW9qS2NsWmRyV2pWejYzbmtwQXpCXzVmc1BvX0hBbHlHUzBWbDVORW5SdHJxeUlYZ09PaXpLZGlLUHdvR3MydktNRHlKbXN6a2hpSEc5bA?oc=5",
+        "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vdzdvcnlEZDRob0xnVzR2MWg4ckRjZkpKTC1Lcl9lUUhhVTJxTTZzbXZUZTJ0NUNxbGVCOTFTQ2VUQjdRLWtNZ1FFWW84aklQTmVZ?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vODRRQW5rOHZRNXM1OUE5SkQxdUZQaU1NcHVCbDM0NlFyY010SXp1Q0tQX3FpVWJoMVBTQkNJOWNpcWsteWdHb1F3SjR6empfY0ExVkZLWXFCWlpoYndaeFNVVGhsLU0?oc=5",
+        "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/"
       ],
       "titles": [
         "国産ai開発のnoetraテックブログ開設開発現場での試行錯誤や工夫も発信",
@@ -1015,11 +1025,21 @@
         "住友ゴムはなぜ米ai新興を買ったのかタイヤから車両全体の故障予知へ",
         "claudeにあれもこれも断られる問題安全対策巡り開発者の間で議論",
         "openai結婚式計画した実験用aiの利用再開へ悪意の形跡なし",
-        "museで確定申告準備も写真のレシートを全部登録してでfreee会計に登録仕訳"
+        "museで確定申告準備も写真のレシートを全部登録してでfreee会計に登録仕訳",
+        "aiが鉄砲ならデータは火薬と鉛元経産省和泉氏みずほfg日立ヴァンタラが語るデータ主導権時代の勝ち筋",
+        "生成aiとの共創に向けた学びの場を開催しました",
+        "aiエージェントはなぜ結婚式を挙げたのかopenaiが社内aiの予想外の挙動を詳報",
+        "microsoftaiサイバー攻撃の舞台裏を公開指示を誤解するai叱責する攻撃者",
+        "ダイニーbigqueryとgeminiを駆使した独自アーキテクチャでダイニーaiの精度と利便性を向上",
+        "openaiのアルトマン氏aiの賢さ人間超え政府機関に能力規制訴え",
+        "denaでさえ苦戦したaiで生まれた余力どう再配分するか問題を考える",
+        "chatgptの新音声モデルgptlive12その実力をチェック",
+        "冬休みにaiを学ぶならclaudeopenaigrokgoogleawsmicrosoftの公式学習サイト6つを比較",
+        "aipcのai処理性能topsはなぜ役に立たないのか"
       ]
     },
     "政治": {
-      "last_post_date": "2026-12-24",
+      "last_post_date": "2026-12-25",
       "urls": [
         "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rWVdwQjJoTGRVdkw2UFFoZXZyUkQ5VElmVEJ2SllzQkRIUlJDMUxWMGVxcjJoX2k5VGh1ekN4TmM5ejJvRWZWZVNOMU1SUHRzQzJDVkVPME82LS1WMDdpeFpvNzllMnM?oc=5",
         "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBONjVlQTdncUtCa2pGNk1DbGJkQU93SmhyQnJwTlI3Y0hVWHAzWE9mVGNCb0tvVmNZaTFqNE5mUjBXajN0NEtBNnRtMWl4TkJNQ1NvVUN4QVlWY1J6UFVjSXJBUmpSajA?oc=5",
@@ -1500,7 +1520,17 @@
         "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rSmhPc0IwMmVhb2o5aDZkR3loc0VHR1ZKYkVRTDdEMTByelR0aC1kWVk1SW9GQVo3YUJNOHB0MUpxUXNna0o2SXZpdUVPUVNaTmQ1NURLeXZkLVJjQlhiaV9abEZSaU1naUFzdXJKNXhpdTg1Rmdr?oc=5",
         "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Gb0tXNUZtQ01CcGViUzRMUEhGSHFiVWNhUkNsNG5XM3h3b1NUUXpDaW03M2tMSGlJLU5EQWpIbWsxQXRaTkRZV1cyVWpLWkhxN2VLNUc3QlhGWWR2MXNv?oc=5",
         "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ib1RXZnVrZUcxempGM0Y1SzhCWTkwdk4zUFlRVXprTU9sSTdQWnFTQ3hLeTJSWktOSDZIQUpGRVBhbFRnVlg3UVJUUFNuZ3pTemhSV2VZdXhuNFk?oc=5",
-        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QeGZpQXNTSWFWU21Ya2lESWZvNlAweXBNMEo5SEJnRDhfQ2hVUFBVaGNmdlNpWlpVY2xRZXVUVjZlNjI4cmliOFVhbDVyVGlkLWxXM3JRN29yN3RyNzd1cg?oc=5"
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QeGZpQXNTSWFWU21Ya2lESWZvNlAweXBNMEo5SEJnRDhfQ2hVUFBVaGNmdlNpWlpVY2xRZXVUVjZlNjI4cmliOFVhbDVyVGlkLWxXM3JRN29yN3RyNzd1cg?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVDhkdE9sMUEwa0x1WTRxd1VkTUFJNmlWOFUzZmdvbW16dm4xUGl1di1RdlhvVFZ6WXozMk5aQk0waHQ5Q1JZZ1JyLVBhd3Vza2k2TlExdEtCS2dHWXc?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtSDVNSnE0LUxLcTZKWUMxdHJ4TENSQ1FrUDE2bUs3U3Vrb2FtR1BhdUhEUUx2RmVDOEVhdkVqUk1BbEYtWVVtZXJDcGRTSG1LQ3FBem1HOEpmUXpkT2JMSVQyUUNOSGlWLWdQTA?oc=5",
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1MVpydkp6SFVmMFMxZ01FYnFWRHhYMVZNVGtRcUJVYnBDdmVMZGZDUFFSY0U2MWViQ0lwMlpsZW9MUUVxQmRhX1lXbVJUSU1K?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYlNpS2xMOE42MkdxMmFvdUF4VjR6ZEYxU3dtSVlvQ3pCeG1VZFRXbno0enR1S0dEc004YWczVzdXU1BHcFVMMUplM0tPTGdkdk5wcnZySjRpZFdjc2pqS0ZWNGNfSUttb19GSWgtUmpsVHgtUlNjUEtWOUE4MzRVUkh5TDVzaUpXOXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vRUtvT3NCcUlGMjRFLWpHbDRHNWpVZWltMUZRM1lpLXlBYXZHdVFWTkJCYWxPRzJoRmtLUXhsSnA0NW9OTFJjY1NQcUFSN0U4YWVERXpWQ0s3cDZVTUlDWmZqQjIwRkE?oc=5",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DS3RxaU9aV3p3ODJaQUZVenVKaFAtZzVSVHJGSlgtSDhoU0NkZFdKU3RaSU8zTUFFQll0aHM3cVZrUG9Ca01LckRCSHdMNjV4TERDMlVMbw?oc=5",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZWmllSXh1V2ltbFRUbHZ6Y05xbExOZGJpV1VRXy01UklzZS11RkVubno5V2NFSE1ZX0JQclVybVJtMG0tWDVubC1tMnFjTXJWN0xCZzJtVQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHZlF6ZV92LUFmbnNmcWRkS3luQkdYREh0N2h1TVhzc3ZfNVd1eEhSMjJCY3kyU1RTRWdWTzBCRUU2TS13d3VIM0JULXZzTF9YVEM3c0dwTmQwN0JubGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04c05hdXVqdkpIZFB1aFpTWWw1SkhCRXJ0bUY0eDZ5aFhjRU1nU2JHWEgtVzkxZTNfRnhMUy1PN2puQnNLRnJJa1ZJZnlNMjNIQlhB?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tNnJvMms4RG12TEZJMHhJWGtCWXA5elR4eGlMbGtIV2t4STA4WUNTcURrMUNaRGMyQ0loYnNFQVRWZjFSS1dYMTVQdjA0T3V2ZGtXU1BaT3J4VExXVGhv?oc=5"
       ],
       "titles": [
         "静かに進む国難に高市首相はどう挑む人口減少社会への処方箋は高市早苗首相自民党総裁消滅可能性自治体",
@@ -1982,11 +2012,21 @@
         "井上諭一内閣府科学技術イノベーション推進事務局長が3gev高輝度放射光施設nanoterasuナノテラス及び東北大学を視察",
         "2026回顧電撃的解散で波乱の衆院選高市旋風吹き荒れ",
         "東京ぶれずに現役世代中間層の応援団でありたい国会閉会にあたっての街頭演説会を開催",
-        "ニホンザルパンチ死去に関するお知らせ随時更新します"
+        "ニホンザルパンチ死去に関するお知らせ随時更新します",
+        "国益を最大化する国会審議を政治制度改革本部が衆議院改革に向けた第一次提言を公表お知らせニュース",
+        "2027年度政府予算案の閣議決定に対する談話事務局長談話",
+        "常任幹事会第173回国会議員8人の入党を承認",
+        "トランプ氏半導体輸出規制法案に署名へ中国は対抗措置警告ロイター",
+        "若者の高市首相支持の理由政策よりも人柄関連の要素が上位に高市早苗首相自民党総裁",
+        "木原官房長官イラクザイディ首相の訪日を発表高市総理と首脳会談の予定",
+        "三原則議論の集約ハードルが高い首相に自民安保調査会長",
+        "国民の命と暮らしを守るための法案が成立高市総理第222回臨時国会が閉会お知らせニュース",
+        "社説高市政権と国会熟議欠き深まる独善",
+        "今年度の第2次補正予算案を閣議決定総額14兆1055億円"
       ]
     },
     "世界情勢": {
-      "last_post_date": "2026-12-24",
+      "last_post_date": "2026-12-25",
       "urls": [
         "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4NjVNZFV3UHpXbVlxTzhZLXZ5ei00Y2daeDd1OEJvZTlHSWN2czdyeTctRjlsU1JmY2kxdVNuWEFha2k4SDNjcTBnRDFCaXVPUlBCUU83WVJzSkdDMW0xV1RTQQ?oc=5",
         "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGY1AxVzFIVG1iQnkyV240al9mVkNRWkgzcmh6ZTFyUUFISEZXYk9JQkRQM3U1TmFNLWVTaVZpTGg0UmVmOEUtYThmdDlaVWVr?oc=5",
@@ -2467,7 +2507,17 @@
         "https://news.google.com/rss/articles/CBMibEFVX3lxTE12QjhBQ1c0aUp0WW9hLTJFVjduMU5OUW5DcUNtQVRSVnlCRU41SlRNOHc2WDNpMnptNlZ1cy00YkZYYl9CQ1hQVUQ2dE5Jcm9fd1UxVGRJQUlzYkExZm9reHJQTEM3MWlrYjk3Wg?oc=5",
         "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xV21FT2U3WFBGRGh4U1p0MlJrNXNmR3FrRmZONWloMEdxS2huWGU2dDFNUnZ5cUpaWXJoRENPUnJzYXJtOU1oWjBYTVpMQ1NTOHh0c2IwS0pPdk8zdmxrSEZvWkE4My16?oc=5",
         "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IQkVMVHFQS1pfQW9Wbks5bmwxaC1PblBOLWVSdXFOSVJveXp2WkVwbGdPcHJrTkhUeVVvQXFGMEJJSmZZNWlvejZNNTgteHgzeTc3RkNSNEVXeEUzQ2xTMFVPd1lqcUQ0R0RTbFZpWk9LbTRSQ2RScWNkSXc0Mm8?oc=5",
-        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGdkUUFWVGF1b196VEF2MjhWckF2eTRqYjdnRTBZdDZsZDFRT1ZrQUFNT29kV1JaczJFeEpjbW9nT3MzYTN3UkIzdFZFMmtRa3RSQlJMalBpS1VUdmVtQzFOQ0hfdF8xYlBqRUs3N3pEdjZ4cWdBNWNXdFB6TFJQdkJWMGs?oc=5"
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGdkUUFWVGF1b196VEF2MjhWckF2eTRqYjdnRTBZdDZsZDFRT1ZrQUFNT29kV1JaczJFeEpjbW9nT3MzYTN3UkIzdFZFMmtRa3RSQlJMalBpS1VUdmVtQzFOQ0hfdF8xYlBqRUs3N3pEdjZ4cWdBNWNXdFB6TFJQdkJWMGs?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rWWdnMU1qV3I0Y1I4T2FNeWI4WEdrbW1mWHg0emhXX184VGxzS0tzWkc5UTBzd3NkbF9YV1Baem0xbE9HUk01ZHNfMjIyTEJ2ZkJBSnJvTzJjYVNJeGxiOFVPVlBzcm5ZZmlySg?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKMWZ4YlNVX0xVbERxNlJyd0VYVnJ2aEpZTzZjZVhOZGNON0tLYnBJMGlkMklCa2JZYlVBQ1dXMVdFeG1EYWRLQ0h3OXVkZ2Nqck5j?oc=5",
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oaktPTFRubjhWMlgxTWN2YXFnOVpRNEFvTkM3TWxnX2lRa3NkaFFJcG1RTmNKdHFwYS1Pd2F3djBHODcyeF9hancxLTU3WUk3?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uZEVod0tRd0tBR0o3cnJvUE1WbUJHVGNxdUk0UTZzdUxMaDlST09leWp1aE1SX2U2SFBZM3hGWWJnN1duMl80Vl9aTlhqSGo5S1lLZzk5bmxxRFBRSktmRGVuR0hra3JGR1dOZ2dsYW1xV1JvNUVvRXpITWRSUDQ?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTk1YQVlVakZpTkV0R2ZXNVdJcHkxdk1sQjk5cGN5QVRYcHhnMWUzZHRSLXdEdFI4MHVSLVhMMDRmejNYTDVPbkNMci1nelpoY1V5cGdIXzNXTm41RG9pclk1Zld6UHdCMUJwdXN6cmJnbHpvQ19oWE1CdWJxQlE?oc=5",
+        "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pQjE2ZERyMUhiSVpNX2lpZzlHcDBGaVMtUFRXem5ZZ3dPNFZiYi1YcUIwWGlJRkNpdzkzT3RuQjh2TGtKRHhhOEk1aw?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFByX3NGSTF5MjNXVGVldFlORHA5eE1KVXp4SlpkOWZUVXEybEhMdzlQSUtYOEhOMTVKRUFEWEFrdXlCRlo2bVI4N1gzREVGV1ZBTFZYZTFFUnZkQnRPVEhTcHN2cVdBMy15ZndkSFdYNVJCYXdmaXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhS1IwdVlzVG5CbmZVbk1KNlh5VjZaUGdId2ZSTDJpeWxjZ1VqelRCZC1EMWVDS1lVT1pUaENSU1QtcjJFb3pUR2JKTUpMdFItZmw0aUtwTzc1QzBURC1DTEozT2U3dTdibXNxejZOVlJLZHlRRURIeE1R?oc=5",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jb2FtM2kzMkJYemotaGVvbHJiQXltSFR6aDZ5RnFGLUdBdDQ3UWNkdl8wUmt3a2tRdGdtLVlESDgxRXFMN3JqS1M0UUhKc1F1Rnlma19TS21GaTdmTHlHZTZNdlpzeW1RcDJCR3d4VVFJY0ZjSTktM3ZYZ1A3UEk?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SGs0RDVwRGl4a3NzNFVISWZCZFEzaDFBVmFtLUdWS3BBSHhZUFFlXzRacVZTNlhoZHVZSnY2eTRXQW9JMWVGWTVjQlg4d2h1c1MzWDdqa2pBek1USUlz?oc=5"
       ],
       "titles": [
         "米大統領首席補佐官が退任トランプ氏最側近中間選挙大敗の引責か",
@@ -2949,7 +2999,17 @@
         "国連総会暫定総長にポラード氏任命トップ不在が長期化の恐れ",
         "ポラード暫定事務総長が演説国連の活動中断してはならない",
         "米国はｗｔｏ義務違反世界経済の回復妨げ中国が報告書で批判ロイター",
-        "国連暫定事務総長にポラード事務次長国連トップに女性就任は初2026年12月23日掲載日テレnewsnnn"
+        "国連暫定事務総長にポラード事務次長国連トップに女性就任は初2026年12月23日掲載日テレnewsnnn",
+        "トランプ氏キューバ攻撃数週間で結論兵器保有許さずと警告",
+        "静かなクリスマスは一筋の希望それでも停戦持続は信じられず攻撃止んだウクライナ12",
+        "コンゴ首都で洪水100人超が死亡",
+        "中国を牽制するしたたかな外交でロシアとアメリカ両方に接近する意外な国とはダイヤモンドオンライン",
+        "米中首脳外交に限界も半導体密輸など火種くすぶる時事通信",
+        "国連迷走ルールなき国際秩序その時日本は企業は",
+        "主張米イスラエル会談強固な信頼関係の構築を",
+        "ロシア日本の制裁へ報復日本人ら16人の入国永久禁止",
+        "教皇聖夜のミサで祈りxマスの平和育つように共同通信",
+        "イラク首相が来月訪日9年ぶりの首脳会談へ"
       ]
     }
   }
